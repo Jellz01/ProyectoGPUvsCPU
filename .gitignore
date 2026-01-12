@@ -1,0 +1,8 @@
+# Ignorar entorno virtual
+venv/
+
+# Ignorar la carpeta de imágenes
+Imagenes/
+
+build/
+
